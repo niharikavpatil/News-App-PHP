@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Account - NewsWave</title>
+</head>
+<body>
+
+<center>
+    <h1><font face="Georgia" size="7">NewsWave</font></h1>
+    <p><i>Small stories from the world of science and technology</i></p>
+</center>
+<hr>
+<p align="center">
+    <a href="abc.html">Front Page</a> &nbsp;|&nbsp;
+    <a href="post.html">Manage Posts</a> &nbsp;|&nbsp;
+    <a href="search.html">Search</a> &nbsp;|&nbsp;
+    <a href="subscribe.html">Newsletter</a> &nbsp;|&nbsp;
+    <a href="Login.html">Sign In</a> &nbsp;|&nbsp;
+    <a href="profile.html">My Account</a>
+</p>
+<hr>
+
+<h2>My Account</h2>
+<form action="profile.html" method="get">
+    <table cellpadding="5">
+        <tr><td><label for="name">Name</label></td><td><input type="text" id="name" name="name"></td></tr>
+        <tr><td><label for="email">Email</label></td><td><input type="email" id="email" name="email"></td></tr>
+    </table>
+    <h3>Topics I like</h3>
+    <input type="checkbox" id="Science" name="interests" value="Science"> <label for="Science">Science</label><br>
+    <input type="checkbox" id="Technology" name="interests" value="Technology"> <label for="Technology">Technology</label><br>
+    <input type="checkbox" id="Health" name="interests" value="Health"> <label for="Health">Health</label><br>
+    <input type="checkbox" id="Gadgets" name="interests" value="Gadgets"> <label for="Gadgets">Gadgets</label><br>
+    <br>
+    <button type="submit">Save</button>
+</form>
+
+<hr>
+<p align="center"><small>NewsWave - college project with sample articles</small></p>
+
+</body>
+</html>

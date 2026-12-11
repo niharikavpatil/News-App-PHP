@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Posts - NewsWave</title>
+</head>
+<body>
+
+<center>
+    <h1><font face="Georgia" size="7">NewsWave</font></h1>
+    <p><i>Small stories from the world of science and technology</i></p>
+</center>
+<hr>
+<p align="center">
+    <a href="abc.html">Front Page</a> &nbsp;|&nbsp;
+    <a href="post.html">Manage Posts</a> &nbsp;|&nbsp;
+    <a href="search.html">Search</a> &nbsp;|&nbsp;
+    <a href="subscribe.html">Newsletter</a> &nbsp;|&nbsp;
+    <a href="Login.html">Sign In</a> &nbsp;|&nbsp;
+    <a href="profile.html">My Account</a>
+</p>
+<hr>
+
+<h2>Manage Posts</h2>
+<p><a href="add.html">Write a new story</a></p>
+<form action="post.html" method="get">
+    Show category:
+    <select name="category">
+        <option>All</option>
+        <option>Science</option>
+        <option>Technology</option>
+        <option>Health</option>
+        <option>Gadgets</option>
+    </select>
+    <button type="submit">Show</button>
+</form>
+<br>
+<table border="1" cellpadding="6" width="100%">
+    <tr><th>Picture</th><th>Headline</th><th>Category</th><th colspan="2">Action</th></tr>
+    <tr>
+        <td><img src="images/solar.jpg" width="100" alt="Students Build a Solar Powered Weather Station"></td>
+        <td>Students Build a Solar Powered Weather Station</td>
+        <td>Science</td>
+        <td><a href="edit.html">Edit</a></td>
+        <td><button type="button">Delete</button></td>
+    </tr>
+    <tr>
+        <td><img src="images/phone.jpg" width="100" alt="Phone Makers Turn Attention to Battery Life"></td>
+        <td>Phone Makers Turn Attention to Battery Life</td>
+        <td>Gadgets</td>
+        <td><a href="edit.html">Edit</a></td>
+        <td><button type="button">Delete</button></td>
+    </tr>
+    <tr>
+        <td><img src="images/lock.jpg" width="100" alt="Simple Habits That Keep Your Passwords Safe"></td>
+        <td>Simple Habits That Keep Your Passwords Safe</td>
+        <td>Technology</td>
+        <td><a href="edit.html">Edit</a></td>
+        <td><button type="button">Delete</button></td>
+    </tr>
+    <tr>
+        <td><img src="images/robot.jpg" width="100" alt="Line Following Robots Take Over the Lab"></td>
+        <td>Line Following Robots Take Over the Lab</td>
+        <td>Technology</td>
+        <td><a href="edit.html">Edit</a></td>
+        <td><button type="button">Delete</button></td>
+    </tr>
+    <tr>
+        <td><img src="images/eye.jpg" width="100" alt="Why Short Screen Breaks Help Your Eyes"></td>
+        <td>Why Short Screen Breaks Help Your Eyes</td>
+        <td>Health</td>
+        <td><a href="edit.html">Edit</a></td>
+        <td><button type="button">Delete</button></td>
+    </tr>
+</table>
+
+<hr>
+<p align="center"><small>NewsWave - college project with sample articles</small></p>
+
+</body>
+</html>

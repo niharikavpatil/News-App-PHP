@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Story - NewsWave</title>
+</head>
+<body>
+
+<center>
+    <h1><font face="Georgia" size="7">NewsWave</font></h1>
+    <p><i>Small stories from the world of science and technology</i></p>
+</center>
+<hr>
+<p align="center">
+    <a href="abc.html">Front Page</a> &nbsp;|&nbsp;
+    <a href="post.html">Manage Posts</a> &nbsp;|&nbsp;
+    <a href="search.html">Search</a> &nbsp;|&nbsp;
+    <a href="subscribe.html">Newsletter</a> &nbsp;|&nbsp;
+    <a href="Login.html">Sign In</a> &nbsp;|&nbsp;
+    <a href="profile.html">My Account</a>
+</p>
+<hr>
+
+<h2>Edit Story</h2>
+<form action="post.html" method="get">
+    <fieldset>
+        <legend>Story details</legend>
+        <p><label for="title">Headline</label><br><input type="text" id="title" name="title" size="60" required></p>
+        <p><label for="category">Category</label><br>
+        <select id="category" name="category">
+        <option>Science</option>
+        <option>Technology</option>
+        <option>Health</option>
+        <option>Gadgets</option>
+        </select></p>
+        <p><label for="content">Story</label><br><textarea id="content" name="content" rows="8" cols="60" required></textarea></p>
+        <p><label for="image">Picture</label><br><input type="file" id="image" name="image" accept="image/*"></p>
+        <button type="submit">Save Changes</button>
+    </fieldset>
+</form>
+<p><a href="post.html">Back to Manage Posts</a></p>
+
+<hr>
+<p align="center"><small>NewsWave - college project with sample articles</small></p>
+
+</body>
+</html>

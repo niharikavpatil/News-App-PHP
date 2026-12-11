@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Manage Posts - NewsWave</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="bg-dark text-white text-center py-3">
+    <h1 class="mb-0">NewsWave</h1>
+    <small>Small stories from the world of science and technology</small>
+</header>
+<nav class="bg-warning py-2">
+    <div class="container d-flex flex-wrap justify-content-center gap-4">
+        <a class="link-dark fw-bold" href="index.html">Front Page</a>
+        <a class="link-dark fw-bold" href="post.html">Manage Posts</a>
+        <a class="link-dark fw-bold" href="search.html">Search</a>
+        <a class="link-dark fw-bold" href="subscribe.html">Newsletter</a>
+        <a class="link-dark fw-bold" href="login.html">Sign In</a>
+        <a class="link-dark fw-bold" href="profile.html">My Account</a>
+    </div>
+</nav>
+
+<main class="container my-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>Manage Posts</h2>
+        <div><a href="add.html" class="btn btn-dark">Write a new story</a></div>
+    </div>
+    <form action="post.html" method="get" class="row g-2 mb-4">
+        <div class="col-auto">
+            <select name="category" class="form-select">
+                <option>All</option>
+                <option>Science</option>
+                <option>Technology</option>
+                <option>Health</option>
+                <option>Gadgets</option>
+            </select>
+        </div>
+        <div class="col-auto"><button type="submit" class="btn btn-warning">Show</button></div>
+    </form>
+    <div class="row row-cols-1 row-cols-md-3 g-3">
+        <div class="col">
+            <div class="card h-100">
+                <img src="images/solar.jpg" class="card-img-top" alt="Students Build a Solar Powered Weather Station">
+                <div class="card-body">
+                    <span class="badge text-bg-secondary">Science</span>
+                    <h5 class="card-title">Students Build a Solar Powered Weather Station</h5>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <a href="edit.html" class="btn btn-sm btn-outline-primary">Edit</a>
+                    <button type="button" class="btn btn-sm btn-outline-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="images/phone.jpg" class="card-img-top" alt="Phone Makers Turn Attention to Battery Life">
+                <div class="card-body">
+                    <span class="badge text-bg-secondary">Gadgets</span>
+                    <h5 class="card-title">Phone Makers Turn Attention to Battery Life</h5>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <a href="edit.html" class="btn btn-sm btn-outline-primary">Edit</a>
+                    <button type="button" class="btn btn-sm btn-outline-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="images/lock.jpg" class="card-img-top" alt="Simple Habits That Keep Your Passwords Safe">
+                <div class="card-body">
+                    <span class="badge text-bg-secondary">Technology</span>
+                    <h5 class="card-title">Simple Habits That Keep Your Passwords Safe</h5>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <a href="edit.html" class="btn btn-sm btn-outline-primary">Edit</a>
+                    <button type="button" class="btn btn-sm btn-outline-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="images/robot.jpg" class="card-img-top" alt="Line Following Robots Take Over the Lab">
+                <div class="card-body">
+                    <span class="badge text-bg-secondary">Technology</span>
+                    <h5 class="card-title">Line Following Robots Take Over the Lab</h5>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <a href="edit.html" class="btn btn-sm btn-outline-primary">Edit</a>
+                    <button type="button" class="btn btn-sm btn-outline-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <img src="images/eye.jpg" class="card-img-top" alt="Why Short Screen Breaks Help Your Eyes">
+                <div class="card-body">
+                    <span class="badge text-bg-secondary">Health</span>
+                    <h5 class="card-title">Why Short Screen Breaks Help Your Eyes</h5>
+                </div>
+                <div class="card-footer d-flex gap-2">
+                    <a href="edit.html" class="btn btn-sm btn-outline-primary">Edit</a>
+                    <button type="button" class="btn btn-sm btn-outline-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="border-top text-center text-secondary py-3">
+    NewsWave - college project with sample articles
+</footer>
+
+</body>
+</html>
