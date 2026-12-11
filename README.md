@@ -1,8 +1,8 @@
 # NewsWave - News App (HTML, Bootstrap 5, PHP and MySQL)
 
 Course: ECS303 Web Technologies
-Name: ______________________
-Registration number: ______________________
+Name: Niharika V Patil
+Registration number:24UG00528
 
 ## Folders
 - `HTML/` - plain HTML pages (start at `abc.html`)
